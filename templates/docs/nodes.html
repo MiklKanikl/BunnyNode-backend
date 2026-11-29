@@ -3,60 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>BunnyNode Documentation</title>
+  <title>BunnyNode Documentation - Nodes</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style/docs.css">
 </head>
 <body>
-  <button class="menu-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+  <button class="menu-toggle" type="button" aria-controls="docs-sidebar" aria-expanded="false" aria-label="Toggle documentation navigation">☰</button>
   <a href="/" class="back-button">← Back to Start</a>
 
-  <div class="sidebar">
-    <a href="/docs/index"><img src="/static/icons/favicon.png" alt="BunnyNode Logo" style="width: 64px; height: 64px; margin-bottom: 1rem;"></a>
+  <aside class="sidebar" id="docs-sidebar">
+    <a class="sidebar-brand" href="/docs/index" aria-label="BunnyNode documentation home"><img src="/static/icons/favicon.png" alt=""></a>
     <h3>BunnyDocs</h3>
-    
-    <div class="section-title">Nodes</div>
+    <div class="section-title">Getting started</div>
     <ul>
-      <li><a href="#basic node properties">Basic Node Properties</a></li>
-      <li><a href="#rect">Rectangle Node</a></li>
-      <li><a href="#ellp">Ellipse Node</a></li>
-      <li><a href="#image">Image Node</a></li>
+      <li><a href="/docs/index">Overview</a></li>
+      <li><a href="/docs/index#create-first-diagram">Create a diagram</a></li>
     </ul>
-  </div>
+    <div class="section-title">Node reference</div>
+    <ul>
+      <li><a href="#basic-properties">Basic properties</a></li>
+      <li><a href="#rect">Rectangle Node</a></li>
+      <li><a href="#ellipse">Ellipse Node</a></li>
+      <li><a href="#image">Image Node</a></li>
+      <li><a href="#edges">Edges</a></li>
+    </ul>
+  </aside>
 
   <div class="doc-card">
     <div class="doc-header">
       <img src="/static/icons/favicon.png" alt="BunnyNode Logo">
-      <h2 style="margin-bottom: 0.5rem;">BunnyDocs</h2>
-      <div class="tagline">Comprehensive guides and API references for BunnyNode</div>
-      <div class="version">Version 1.0.0</div>
+      <h1>BunnyDocs</h1>
+      <div class="tagline">Node and edge reference</div>
     </div>
     
     <div class="doc-content">
-      <section id="basic node properties">
-        <h2>Basic Node Properties</h2>
-        <p>Every node in BunnyNode has several basic properties that define its appearance and behavior:</p>
+      <section id="basic-properties">
+        <h2>Basic node properties</h2>
+        <p>Every node shares the following canvas properties:</p>
         <ul>
-          <li><strong>Position</strong>: x/y coordinates of the node in the canvas</li>
-          <li><strong>Size</strong>: width/height of the node</li>
-          <li><strong>Color</strong>: The fill color of the node</li>
+          <li><strong>Position:</strong> the node's X and Y location on the canvas.</li>
+          <li><strong>Size:</strong> the node's width and height.</li>
+          <li><strong>Fill color:</strong> the main color displayed inside the node.</li>
         </ul>
+        <p>Drag a node to reposition it. Use its resize controls or editing tools to change its dimensions.</p>
       </section>
 
       <section id="rect">
         <h2>Rectangle Node</h2>
-        <p>Rectangle shaped node with only basic properties. Created via R or menubar.</p>
+        <p>Add a rectangular node for labels, steps, components, or blocks of information.</p>
+        <p><strong>Create:</strong> press <kbd>R</kbd> or choose Rectangle from the app menu.</p>
       </section>
 
-      <section id="ellp">
+      <section id="ellipse">
         <h2>Ellipse Node</h2>
-        <p>Ellipse shaped node with only basic properties. Created via E or menubar.</p>
+        <p>Add an ellipse for a start or end point, a decision area, or a distinct concept.</p>
+        <p><strong>Create:</strong> press <kbd>E</kbd> or choose Ellipse from the app menu.</p>
       </section>
 
       <section id="image">
         <h2>Image Node</h2>
-        <p>Image node that allows you to insert and manipulate images within your diagram. Created via I or menubar.</p>
+        <p>Add an image to include supporting visuals, screenshots, or diagrams in the canvas.</p>
+        <p><strong>Create:</strong> press <kbd>I</kbd> or choose Image from the app menu.</p>
+      </section>
+
+      <section id="edges">
+        <h2>Edges</h2>
+        <p>Edges connect nodes and describe relationships between them. Use edges for processes, dependencies, data flow, or any directional or structural connection in a diagram.</p>
+        <div class="callout">Keep edge labels and node text concise. If a diagram becomes difficult to read, split it into smaller connected diagrams or groups.</div>
       </section>
     </div>
   </div>
